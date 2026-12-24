@@ -160,10 +160,10 @@
 
         utility {
             bindings = <
-             &kp C_BRIGHTNESS_INC  &bt BT_PRV  &kp PRINTSCREEN  &trans      &kp C_VOL_UP  &kp F15  &kp F7  &kp F8  &kp F9  &kp F10
-&kp K_POWER  &kp C_BRIGHTNESS_DEC  &bt BT_NXT  &trans           &trans      &kp K_VOL_DN  &kp F14  &kp F4  &kp F5  &kp F6  &kp F11  &trans
-             &kp K_SLEEP           &bt BT_CLR  &trans           &kp C_PLAY  &kp K_MUTE    &kp F13  &kp F1  &kp F2  &kp F3  &kp F12
-                                               &trans           &trans      &trans        &trans   &trans  &trans
+             &kp C_BRIGHTNESS_INC  &bt BT_PRV  &kp PRINTSCREEN  &trans            &kp K_VOL_UP  &kp F15  &kp F7  &kp F8  &kp F9  &kp F10
+&kp K_POWER  &kp C_BRIGHTNESS_DEC  &bt BT_NXT  &trans           &trans            &kp K_VOL_DN  &kp F14  &kp F4  &kp F5  &kp F6  &kp F11  &trans
+             &kp K_SLEEP           &bt BT_CLR  &trans           &kp K_PLAY_PAUSE  &kp K_MUTE    &kp F13  &kp F1  &kp F2  &kp F3  &kp F12
+                                               &trans           &trans            &trans        &trans   &trans  &trans
             >;
         };
     };
